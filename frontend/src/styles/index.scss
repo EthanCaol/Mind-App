@@ -1,0 +1,52 @@
+@use "./element.scss";
+@use "./var.scss";
+
+body {
+    padding: 0;
+    margin: 0;
+    color: var(--font-default);
+    background-color: var(--bg-default);
+}
+
+a {
+    text-decoration: none;
+    outline: none;
+}
+
+input {
+    border: none;
+    outline: none;
+    appearance: none;
+    background-color: transparent;
+    padding: 0;
+    margin: 0;
+
+    &::placeholder {
+        user-select: none;
+    }
+}
+
+code {
+    font-family: "Cascadia Code";
+}
+
+img {
+    width: 100%;
+    max-width: 100%;
+}
+
+.markdown {
+    font-size: 15px;
+    line-height: 24px;
+}
+
+// 图标预样式
+.iconfont {
+    width: 16px;
+    aspect-ratio: 1;
+
+    // 图标居中
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

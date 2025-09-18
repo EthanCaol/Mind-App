@@ -1,0 +1,47 @@
+// 夜间模式 (默认)
+:root[class="dark"] {
+    --bg-default: #24292e;
+    --bg-active: #2c3136;
+    --bg-light: #3a4046;
+    --bg-stroke: #1b1f23;
+
+    --side-menu-default: #1f2428;
+    --side-menu-active: #282e34;
+
+    --icon-default: #6a737d;
+    --icon-bg-active: #41464a;
+    --icon-font-active: #e1e4e8;
+
+    --font-default: #ccd0d2;
+    --font-active: #e1e4e8;
+
+    --search-bar-default: #2f3439;
+    --search-bar-active: #353a3e;
+    --search-bar-border: #52575b;
+
+    --side-bar-active: #e9816f;
+}
+
+// 日间模式
+[class="light"] {
+    --bg-default: #dbd6d1;
+    --bg-active: #cfc6bd;
+    --bg-light:#e7e2dd;
+    --bg-stroke: #e4e0dc;
+
+    --side-menu-default: #e0dbd7;
+    --side-menu-active: #d7d1cb;
+
+    --icon-default: #958c82;
+    --icon-bg-active: #bcab9a;
+    --icon-font-active: #2e2a25;
+
+    --font-default: #6d6151;
+    --font-active: #54422c;
+
+    --search-bar-default: #d0cbc6;
+    --search-bar-active: #cac5c1;
+    --search-bar-border: #ada8a4;
+
+    --side-bar-active: #067d93;
+}
